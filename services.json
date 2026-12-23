@@ -1,0 +1,24 @@
+{
+  "timeoutMs": 10000,
+  "slowMs": 3000,
+  "everyMinutes": 5,
+  "agent": "status-check (+https://github.com/savastutumlu95/status)",
+  "controls": ["https://example.com/", "https://www.iana.org/"],
+  "services": [
+    { "id": "saglama-home", "group": "Sağlama", "name": "home page", "url": "https://www.saglama.com/", "host": "www.saglama.com", "status": 200, "minBytes": 20000,
+      "must": ["Sağlama", "BIST"] },
+    { "id": "saglama-company", "group": "Sağlama", "name": "a company’s page with its figures", "url": "https://www.saglama.com/en/companies/BIMAS", "host": "www.saglama.com", "status": 200, "minBytes": 20000,
+      "must": ["BİM Birleşik Mağazalar", "total assets"],
+      "mustMatch": [{ "what": "three ratios in percent", "re": "\\d{1,3}\\.\\d{1,2} ?%", "times": 3 }, { "what": "an amount in lira", "re": "TRY ?\\d{1,3}(,\\d{3}){2,}", "times": 1 }] },
+    { "id": "saglama-data", "group": "Sağlama", "name": "data address (it asks for a key, as it should)", "url": "https://www.saglama.com/api/v1/liste", "host": "www.saglama.com", "status": 401, "minBytes": 50,
+      "must": ["x-api-key", "\"ok\": false"] },
+    { "id": "takhrij", "group": "Takhrij", "name": "takhrij.org", "url": "https://takhrij.org/", "host": "takhrij.org", "status": 200, "minBytes": 5000, "must": ["Takhrij", "Where is it written?"] },
+    { "id": "mawla", "group": "Mawla", "name": "mawla.app", "url": "https://www.mawla.app/", "host": "www.mawla.app", "status": 200, "minBytes": 10000, "must": ["Mawla", "Namaz"] },
+    { "id": "1in46", "group": "1in46", "name": "1in46.com", "url": "https://www.1in46.com/", "host": "www.1in46.com", "status": 200, "minBytes": 10000, "must": ["1in46", "Dream"] },
+    { "id": "setupmotion", "group": "SetupMotion", "name": "setupmotion.com", "url": "https://setupmotion.com/", "host": "setupmotion.com", "status": 200, "minBytes": 10000, "must": ["SetupMotion", "Assembly"] },
+    { "id": "okulyazilimevi", "group": "Okul Yazılım Evi", "name": "okulyazilimevi.com", "url": "https://okulyazilimevi.com/", "host": "okulyazilimevi.com", "status": 200, "minBytes": 10000, "must": ["Stratagem", "ödev"] },
+    { "id": "savastutumlu", "group": "Savaş Tutumlu", "name": "savastutumlu.com", "url": "https://savastutumlu.com/", "host": "savastutumlu.com", "status": 200, "minBytes": 20000, "must": ["Savaş Tutumlu"] },
+    { "id": "stratagem", "group": "Stratagem Systems", "name": "stratagem-systems.com", "url": "https://www.stratagem-systems.com/", "host": "www.stratagem-systems.com", "status": 200, "minBytes": 10000, "must": ["Stratagem Systems"] },
+    { "id": "stratagem-form", "group": "Stratagem Systems", "name": "the server behind the contact form", "url": "https://www.stratagem-systems.com/api/health", "host": "www.stratagem-systems.com", "status": 200, "minBytes": 10, "must": ["\"status\":\"ok\""] }
+  ]
+}

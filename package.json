@@ -1,0 +1,1 @@
+{ "name": "status", "private": true, "type": "module", "engines": { "node": ">=24.2" }, "scripts": { "test": "node --test", "check": "node run.mjs --data record" } }

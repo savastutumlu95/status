@@ -1,0 +1,7 @@
+# One line a day
+
+Written by the checker after each day ends (UTC). «Measured» is the share of the day that a check speaks for. An address with less than half its day measured isn't counted as up all day.
+
+| Day | Measured | Up all day, as far as measured | Failed checks | Faults |
+|---|---|---|---|---|
+

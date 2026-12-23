@@ -1,0 +1,11 @@
+name = "status-timer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false # no public address
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+REPO = "savastutumlu95/status"
+# GITHUB_TOKEN is a secret of the Worker (npx wrangler secret put GITHUB_TOKEN), never a line in this file.

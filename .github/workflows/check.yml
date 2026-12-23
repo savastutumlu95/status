@@ -1,0 +1,91 @@
+name: Check
+on:
+  schedule:
+    - cron: "3-58/5 * * * *" # GitHub's own clock. It is late for hours, so it is only the spare one (see README)
+  workflow_dispatch:         # the real clock presses this every five minutes
+    inputs:
+      drill:
+        description: "Send a test notice, to see that the mail arrives"
+        type: boolean
+        default: false
+concurrency:
+  group: check
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # the record, and one line a day
+      issues: write   # the notice
+    outputs:
+      page: ${{ steps.round.outputs.page }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Fetch the record
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin refs/heads/record >/dev/null; then
+            git fetch --depth 1 origin record:refs/remotes/origin/record
+            git worktree add -B record record origin/record
+          else
+            git worktree add --orphan -b record record
+          fi
+      - name: Look at every address
+        id: round
+        run: node run.mjs --data record --by "${{ github.event_name == 'schedule' && 'github' || 'timer' }}" --gap 120
+      - name: Keep the round
+        if: steps.round.outputs.looked == 'true'
+        env:
+          LINE: ${{ steps.round.outputs.line }}
+        run: bash keep.sh record "$LINE"
+      - name: Tell me, when a fault begins or ends
+        if: steps.round.outputs.tell == 'true'
+        run: |
+          node issues.mjs record
+          bash keep.sh record "notice sent"
+      - name: One line a day
+        if: steps.round.outputs.looked == 'true'
+        run: |
+          node ledger.mjs record
+          bash keep.sh . "One line for yesterday" DAYS.md
+      - name: Build the page
+        if: steps.round.outputs.page == 'true'
+        run: node page.mjs --data record --out site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: steps.round.outputs.page == 'true'
+        with:
+          path: site
+      - name: Test notice
+        if: inputs.drill
+        run: |
+          url=$(gh issue create --title "Test: this is what a fault looks like" --body "Nothing is down. This only shows that the mail arrives." --assignee "$GITHUB_REPOSITORY_OWNER")
+          gh issue close "$url" --comment "And this is what the end of a fault looks like."
+      - name: The checker itself is broken (told once, not every five minutes)
+        if: failure()
+        run: |
+          gh label create checker --force --description "The checker, not a service" >/dev/null
+          open=$(gh issue list --label checker --state open --json number --jq length)
+          [ "$open" != 0 ] || gh issue create --title "The checker itself is broken" --label checker --assignee "$GITHUB_REPOSITORY_OWNER" --body "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+  page:
+    needs: look
+    if: needs.look.outputs.page == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.put.outputs.page_url }}
+    steps:
+      - id: put
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
