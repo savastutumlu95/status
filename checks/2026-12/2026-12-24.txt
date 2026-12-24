@@ -2176,3 +2176,14 @@
 2026-12-24T17:55:46Z	savastutumlu	up	503	200	
 2026-12-24T17:55:46Z	stratagem	up	697	200	
 2026-12-24T17:55:46Z	stratagem-form	up	855	200	
+2026-12-24T18:00:58Z	saglama-home	up	238	200	
+2026-12-24T18:00:58Z	saglama-company	up	200	200	
+2026-12-24T18:00:58Z	saglama-data	up	187	401	
+2026-12-24T18:00:58Z	takhrij	up	182	200	
+2026-12-24T18:00:58Z	mawla	up	368	200	
+2026-12-24T18:00:58Z	1in46	up	325	200	
+2026-12-24T18:00:58Z	setupmotion	up	426	200	
+2026-12-24T18:00:58Z	okulyazilimevi	up	402	200	
+2026-12-24T18:00:58Z	savastutumlu	up	406	200	
+2026-12-24T18:00:58Z	stratagem	up	661	200	
+2026-12-24T18:00:58Z	stratagem-form	up	578	200	
