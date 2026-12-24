@@ -4,4 +4,4 @@ Written by the checker after each day ends (UTC). «Measured» is the share of t
 
 | Day | Measured | Up all day, as far as measured | Failed checks | Faults |
 |---|---|---|---|---|
-
+| 2026-12-23 | 24% | 0 of 11 | 0 of 748 | 0 |
