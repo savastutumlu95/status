@@ -121,5 +121,128 @@
    "ms": 541,
    "ms95": 821
   }
+ },
+ "2026-12-24": {
+  "saglama-home": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 302,
+   "ms95": 652
+  },
+  "saglama-company": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 261,
+   "ms95": 538
+  },
+  "saglama-data": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 320,
+   "ms95": 1567
+  },
+  "takhrij": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 282,
+   "ms95": 524
+  },
+  "mawla": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 378,
+   "ms95": 771
+  },
+  "1in46": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 373,
+   "ms95": 645
+  },
+  "setupmotion": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 402,
+   "ms95": 597
+  },
+  "okulyazilimevi": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 415,
+   "ms95": 751
+  },
+  "savastutumlu": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 446,
+   "ms95": 725
+  },
+  "stratagem": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 524,
+   "ms95": 900
+  },
+  "stratagem-form": {
+   "up": 81019000,
+   "down": 0,
+   "open": 5381000,
+   "checks": 270,
+   "failed": 0,
+   "slow": 1,
+   "voids": 0,
+   "ms": 589,
+   "ms95": 900
+  }
  }
 }
