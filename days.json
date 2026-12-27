@@ -367,5 +367,128 @@
    "ms": 567,
    "ms95": 834
   }
+ },
+ "2026-12-26": {
+  "saglama-home": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 307,
+   "ms95": 603
+  },
+  "saglama-company": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 257,
+   "ms95": 456
+  },
+  "saglama-data": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 324,
+   "ms95": 1518
+  },
+  "takhrij": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 284,
+   "ms95": 493
+  },
+  "mawla": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 381,
+   "ms95": 614
+  },
+  "1in46": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 363,
+   "ms95": 607
+  },
+  "setupmotion": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 386,
+   "ms95": 604
+  },
+  "okulyazilimevi": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 390,
+   "ms95": 606
+  },
+  "savastutumlu": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 432,
+   "ms95": 668
+  },
+  "stratagem": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 519,
+   "ms95": 814
+  },
+  "stratagem-form": {
+   "up": 86400000,
+   "down": 0,
+   "open": 0,
+   "checks": 290,
+   "failed": 0,
+   "slow": 0,
+   "voids": 0,
+   "ms": 572,
+   "ms95": 821
+  }
  }
 }
