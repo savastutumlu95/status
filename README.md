@@ -35,6 +35,6 @@ node page.mjs --data record      # the page, in site/
 node run.mjs --data record --rebuild   # count every day again from the text files
 ```
 
-`services.json` holds the addresses. Coding agents typed most of this. How it counts was my decision, and I answer for it.
+`services.json` holds the addresses. How it counts was my decision, and I answer for it.
 
 Savaş Tutumlu · [savastutumlu.com](https://savastutumlu.com)
