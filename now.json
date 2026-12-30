@@ -1,82 +1,82 @@
 {
- "at": "2026-12-30T21:50:46Z",
- "before": "2026-12-30T21:45:43Z",
+ "at": "2026-12-30T21:55:56Z",
+ "before": "2026-12-30T21:50:46Z",
  "by": "timer",
  "results": [
   {
    "id": "saglama-home",
    "word": "up",
-   "ms": 467,
+   "ms": 216,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-company",
    "word": "up",
-   "ms": 429,
+   "ms": 134,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-data",
    "word": "up",
-   "ms": 434,
+   "ms": 158,
    "code": 401,
    "why": ""
   },
   {
    "id": "takhrij",
    "word": "up",
-   "ms": 416,
+   "ms": 127,
    "code": 200,
    "why": ""
   },
   {
    "id": "mawla",
    "word": "up",
-   "ms": 627,
+   "ms": 283,
    "code": 200,
    "why": ""
   },
   {
    "id": "1in46",
    "word": "up",
-   "ms": 537,
+   "ms": 219,
    "code": 200,
    "why": ""
   },
   {
    "id": "setupmotion",
    "word": "up",
-   "ms": 556,
+   "ms": 250,
    "code": 200,
    "why": ""
   },
   {
    "id": "okulyazilimevi",
    "word": "up",
-   "ms": 549,
+   "ms": 232,
    "code": 200,
    "why": ""
   },
   {
    "id": "savastutumlu",
    "word": "up",
-   "ms": 609,
+   "ms": 264,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem",
    "word": "up",
-   "ms": 661,
+   "ms": 425,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem-form",
    "word": "up",
-   "ms": 683,
+   "ms": 586,
    "code": 200,
    "why": ""
   }
@@ -85,43 +85,43 @@
   "day": "2026-12-30",
   "figures": {
    "saglama-home": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 305,
+    "ms": 304,
     "ms95": 576
    },
    "saglama-company": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 256,
+    "ms": 255,
     "ms95": 421
    },
    "saglama-data": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 330,
+    "ms": 328,
     "ms95": 1597
    },
    "takhrij": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -129,76 +129,76 @@
     "ms95": 436
    },
    "mawla": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 406,
+    "ms": 404,
     "ms95": 838
    },
    "1in46": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 351,
+    "ms": 350,
     "ms95": 596
    },
    "setupmotion": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 392,
+    "ms": 391,
     "ms95": 580
    },
    "okulyazilimevi": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 383,
+    "ms": 382,
     "ms95": 562
    },
    "savastutumlu": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 422,
+    "ms": 421,
     "ms95": 638
    },
    "stratagem": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 527,
+    "ms": 524,
     "ms95": 888
    },
    "stratagem-form": {
-    "up": 78646001,
+    "up": 78956001,
     "down": 0,
     "open": 0,
-    "checks": 263,
+    "checks": 264,
     "failed": 0,
     "slow": 0,
     "voids": 0,
