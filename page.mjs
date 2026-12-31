@@ -101,7 +101,7 @@ export function render({ config, now: latest, days, state, reports, stories = {}
 ${config.services.map(row).join('\n')}</section>
 <section><h2>Faults since ${start}</h2>${faults ? `<ol class="list">${faults}</ol>` : `<p>None so far. A fault is two failed checks in a row, and it appears here by itself.</p>`}</section>
 <section><h2>Before ${start}</h2>
-<p>The measuring began that day. There is no uptime figure for the time before it, and I won’t estimate one. Seven of the eight domains are less than a year old. The oldest, stratagem-systems.com, was registered in October 2025.</p>
+<p>The measuring began that day. There is no uptime figure for the time before it, and I won’t estimate one. Seven of the eight domains were registered in 2026. The oldest, stratagem-systems.com, is from October 2025.</p>
 <p>One thing I can read back: Vercel, the company that hosts seven of the eight, keeps its log for 36 days. From 18 November to 23 December 2026 those seven sites gave a server error 4 times. That is not an uptime figure. A visitor who never got through to Vercel isn’t in its log.</p></section>
 <section><h2>Up, and right?</h2><p>A page can answer all day and show a wrong figure. No monitor sees that. Sağlama therefore keeps a <a href="https://www.saglama.com/en/method#duzeltme">public log of its own</a>: every correction, with the old figure beside the new one.</p>${told ? `<ol class="list">${told}</ol>` : ''}</section>
 <section><h2>How I count</h2><ul class="rules">
