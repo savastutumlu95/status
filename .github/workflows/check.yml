@@ -67,14 +67,14 @@ jobs:
       - name: Test notice
         if: inputs.drill
         run: |
-          url=$(gh issue create --title "Test: this is what a fault looks like" --body "Nothing is down. This only shows that the mail arrives." --assignee "$GITHUB_REPOSITORY_OWNER")
+          url=$(gh issue create --title "Test: this is what a fault looks like" --body "Nothing is down. This only shows that the mail arrives. cc @$(jq -r .alsoTell services.json)" --assignee "$GITHUB_REPOSITORY_OWNER")
           gh issue close "$url" --comment "And this is what the end of a fault looks like."
       - name: The checker itself is broken (told once, not every five minutes)
         if: failure()
         run: |
           gh label create checker --force --description "The checker, not a service" >/dev/null
           open=$(gh issue list --label checker --state open --json number --jq length)
-          [ "$open" != 0 ] || gh issue create --title "The checker itself is broken" --label checker --assignee "$GITHUB_REPOSITORY_OWNER" --body "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          [ "$open" != 0 ] || gh issue create --title "The checker itself is broken" --label checker --assignee "$GITHUB_REPOSITORY_OWNER" --body "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID cc @$(jq -r .alsoTell services.json)"
   page:
     needs: look
     if: needs.look.outputs.page == 'true'

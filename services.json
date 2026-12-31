@@ -2,6 +2,7 @@
   "timeoutMs": 10000,
   "slowMs": 3000,
   "everyMinutes": 5,
+  "alsoTell": "savastutumlu-cpu",
   "agent": "status-check (+https://github.com/savastutumlu95/status)",
   "controls": ["https://example.com/", "https://www.iana.org/"],
   "services": [

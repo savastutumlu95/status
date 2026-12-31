@@ -1,10 +1,12 @@
 // Tells me, once. A fault opens one GitHub issue, and GitHub sends me one mail. When it is over, the
 // issue is closed, and that is the second mail. Services that fall over together share one issue.
+// GitHub writes to the mailbox of every account that is assigned or named. The notice also names my second
+// account (alsoTell in services.json), so that it reaches the mailbox I read all day.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { length } from './lib/faults.mjs';
 
-export async function sync(state, services, { api, repo, token, owner = repo.split('/')[0], save = () => {} }) {
+export async function sync(state, services, { api, repo, token, owner = repo.split('/')[0], alsoTell, save = () => {} }) {
   const call = async (method, path, body) => {
     const answer = await fetch(`${api}/repos/${repo}${path}`, {
       method, body: body && JSON.stringify(body), signal: AbortSignal.timeout(20000),
@@ -24,7 +26,7 @@ export async function sync(state, services, { api, repo, token, owner = repo.spl
     if (number) await call('POST', `/issues/${number}/comments`, { body: `Also down:\n\n${text}` });
     else {
       const title = fresh.length === 1 ? `Down: ${name(fresh[0])}` : `Down: ${fresh.length} addresses`;
-      number = (await call('POST', '/issues', { title, labels: ['fault'], assignees: [owner], body: `${text}\n\nTwo checks in a row failed. When it is over, tell it in ten lines: faults/TEMPLATE.md` })).number;
+      number = (await call('POST', '/issues', { title, labels: ['fault'], assignees: [owner], body: `${text}\n\nTwo checks in a row failed. When it is over, tell it in ten lines: faults/TEMPLATE.md${alsoTell ? `\n\ncc @${alsoTell}` : ''}` })).number;
     }
     for (const f of fresh) f.issue = number;
     save();
@@ -42,8 +44,9 @@ export async function sync(state, services, { api, repo, token, owner = repo.spl
 if (import.meta.main) {
   const file = join(process.argv[2] ?? 'record', 'state.json');
   const state = JSON.parse(readFileSync(file, 'utf8'));
-  const { services } = JSON.parse(readFileSync(join(import.meta.dirname, 'services.json'), 'utf8'));
+  const { services, alsoTell } = JSON.parse(readFileSync(join(import.meta.dirname, 'services.json'), 'utf8'));
   await sync(state, services, {
+    alsoTell,
     api: process.env.GITHUB_API_URL ?? 'https://api.github.com', repo: process.env.GITHUB_REPOSITORY, token: process.env.GITHUB_TOKEN,
     save: () => writeFileSync(file, JSON.stringify(state, null, 1) + '\n'),
   });
