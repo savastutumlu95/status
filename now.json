@@ -1,82 +1,82 @@
 {
- "at": "2026-12-31T02:30:51Z",
- "before": "2026-12-31T02:25:25Z",
+ "at": "2026-12-31T02:35:28Z",
+ "before": "2026-12-31T02:30:51Z",
  "by": "timer",
  "results": [
   {
    "id": "saglama-home",
    "word": "up",
-   "ms": 279,
+   "ms": 356,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-company",
    "word": "up",
-   "ms": 258,
+   "ms": 332,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-data",
    "word": "up",
-   "ms": 334,
+   "ms": 365,
    "code": 401,
    "why": ""
   },
   {
    "id": "takhrij",
    "word": "up",
-   "ms": 282,
+   "ms": 386,
    "code": 200,
    "why": ""
   },
   {
    "id": "mawla",
    "word": "up",
-   "ms": 366,
+   "ms": 558,
    "code": 200,
    "why": ""
   },
   {
    "id": "1in46",
    "word": "up",
-   "ms": 416,
+   "ms": 506,
    "code": 200,
    "why": ""
   },
   {
    "id": "setupmotion",
    "word": "up",
-   "ms": 361,
+   "ms": 551,
    "code": 200,
    "why": ""
   },
   {
    "id": "okulyazilimevi",
    "word": "up",
-   "ms": 418,
+   "ms": 599,
    "code": 200,
    "why": ""
   },
   {
    "id": "savastutumlu",
    "word": "up",
-   "ms": 494,
+   "ms": 658,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem",
    "word": "up",
-   "ms": 540,
+   "ms": 731,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem-form",
    "word": "up",
-   "ms": 1633,
+   "ms": 844,
    "code": 200,
    "why": ""
   }
@@ -85,10 +85,10 @@
   "day": "2026-12-31",
   "figures": {
    "saglama-home": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -96,21 +96,21 @@
     "ms95": 714
    },
    "saglama-company": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 300,
+    "ms": 311,
     "ms95": 510
    },
    "saglama-data": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -118,32 +118,32 @@
     "ms95": 1640
    },
    "takhrij": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 298,
+    "ms": 301,
     "ms95": 491
    },
    "mawla": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 388,
+    "ms": 400,
     "ms95": 726
    },
    "1in46": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -151,58 +151,58 @@
     "ms95": 578
    },
    "setupmotion": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 399,
+    "ms": 400,
     "ms95": 624
    },
    "okulyazilimevi": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 378,
+    "ms": 379,
     "ms95": 630
    },
    "savastutumlu": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 391,
-    "ms95": 648
+    "ms": 420,
+    "ms95": 658
    },
    "stratagem": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 503,
+    "ms": 512,
     "ms95": 889
    },
    "stratagem-form": {
-    "up": 9051001,
+    "up": 9328001,
     "down": 0,
     "open": 0,
-    "checks": 32,
+    "checks": 33,
     "failed": 0,
     "slow": 1,
     "voids": 0,
-    "ms": 559,
+    "ms": 568,
     "ms95": 1633
    }
   }
