@@ -1,82 +1,82 @@
 {
- "at": "2027-01-01T14:00:38Z",
- "before": "2027-01-01T13:55:57Z",
+ "at": "2027-01-01T14:05:56Z",
+ "before": "2027-01-01T14:00:38Z",
  "by": "timer",
  "results": [
   {
    "id": "saglama-home",
    "word": "up",
-   "ms": 494,
+   "ms": 262,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-company",
    "word": "up",
-   "ms": 371,
+   "ms": 264,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-data",
    "word": "up",
-   "ms": 365,
+   "ms": 283,
    "code": 401,
    "why": ""
   },
   {
    "id": "takhrij",
    "word": "up",
-   "ms": 361,
+   "ms": 259,
    "code": 200,
    "why": ""
   },
   {
    "id": "mawla",
    "word": "up",
-   "ms": 866,
+   "ms": 358,
    "code": 200,
    "why": ""
   },
   {
    "id": "1in46",
    "word": "up",
-   "ms": 414,
+   "ms": 396,
    "code": 200,
    "why": ""
   },
   {
    "id": "setupmotion",
    "word": "up",
-   "ms": 398,
+   "ms": 358,
    "code": 200,
    "why": ""
   },
   {
    "id": "okulyazilimevi",
    "word": "up",
-   "ms": 437,
+   "ms": 435,
    "code": 200,
    "why": ""
   },
   {
    "id": "savastutumlu",
    "word": "up",
-   "ms": 478,
+   "ms": 445,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem",
    "word": "up",
-   "ms": 560,
+   "ms": 622,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem-form",
    "word": "up",
-   "ms": 611,
+   "ms": 658,
    "code": 200,
    "why": ""
   }
@@ -85,21 +85,21 @@
   "day": "2027-01-01",
   "figures": {
    "saglama-home": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 1,
     "voids": 0,
-    "ms": 292,
+    "ms": 290,
     "ms95": 549
    },
    "saglama-company": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -107,10 +107,10 @@
     "ms95": 424
    },
    "saglama-data": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 1,
     "voids": 0,
@@ -118,21 +118,21 @@
     "ms95": 1436
    },
    "takhrij": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 263,
+    "ms": 262,
     "ms95": 468
    },
    "mawla": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -140,10 +140,10 @@
     "ms95": 613
    },
    "1in46": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 1,
     "voids": 0,
@@ -151,10 +151,10 @@
     "ms95": 596
    },
    "setupmotion": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -162,10 +162,10 @@
     "ms95": 534
    },
    "okulyazilimevi": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -173,10 +173,10 @@
     "ms95": 565
    },
    "savastutumlu": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -184,10 +184,10 @@
     "ms95": 630
    },
    "stratagem": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
@@ -195,10 +195,10 @@
     "ms95": 716
    },
    "stratagem-form": {
-    "up": 50438001,
+    "up": 50756001,
     "down": 0,
     "open": 0,
-    "checks": 171,
+    "checks": 172,
     "failed": 0,
     "slow": 0,
     "voids": 0,
