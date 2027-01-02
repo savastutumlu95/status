@@ -1,59 +1,59 @@
 {
  "since": "2026-12-23T18:14:23Z",
- "last": "2027-01-02T04:55:16Z",
+ "last": "2027-01-02T05:00:42Z",
  "seen": {
   "saglama-home": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "saglama-company": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "saglama-data": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "takhrij": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "mawla": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "1in46": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "setupmotion": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "okulyazilimevi": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "savastutumlu": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "stratagem": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   },
   "stratagem-form": {
-   "lastGood": "2027-01-02T04:55:16Z",
+   "lastGood": "2027-01-02T05:00:42Z",
    "bad": null,
    "good": null
   }
