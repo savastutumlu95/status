@@ -1,82 +1,82 @@
 {
- "at": "2027-01-02T03:00:18Z",
- "before": "2027-01-02T02:55:38Z",
+ "at": "2027-01-02T03:05:44Z",
+ "before": "2027-01-02T03:00:18Z",
  "by": "timer",
  "results": [
   {
    "id": "saglama-home",
    "word": "up",
-   "ms": 316,
+   "ms": 206,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-company",
    "word": "up",
-   "ms": 281,
+   "ms": 176,
    "code": 200,
    "why": ""
   },
   {
    "id": "saglama-data",
    "word": "up",
-   "ms": 322,
+   "ms": 252,
    "code": 401,
    "why": ""
   },
   {
    "id": "takhrij",
    "word": "up",
-   "ms": 274,
+   "ms": 198,
    "code": 200,
    "why": ""
   },
   {
    "id": "mawla",
    "word": "up",
-   "ms": 500,
+   "ms": 333,
    "code": 200,
    "why": ""
   },
   {
    "id": "1in46",
    "word": "up",
-   "ms": 366,
+   "ms": 246,
    "code": 200,
    "why": ""
   },
   {
    "id": "setupmotion",
    "word": "up",
-   "ms": 452,
+   "ms": 322,
    "code": 200,
    "why": ""
   },
   {
    "id": "okulyazilimevi",
    "word": "up",
-   "ms": 430,
+   "ms": 345,
    "code": 200,
    "why": ""
   },
   {
    "id": "savastutumlu",
    "word": "up",
-   "ms": 484,
+   "ms": 332,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem",
    "word": "up",
-   "ms": 527,
+   "ms": 346,
    "code": 200,
    "why": ""
   },
   {
    "id": "stratagem-form",
    "word": "up",
-   "ms": 576,
+   "ms": 368,
    "code": 200,
    "why": ""
   }
@@ -85,124 +85,124 @@
   "day": "2027-01-02",
   "figures": {
    "saglama-home": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 306,
+    "ms": 290,
     "ms95": 720
    },
    "saglama-company": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 270,
+    "ms": 267,
     "ms95": 416
    },
    "saglama-data": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 321,
+    "ms": 313,
     "ms95": 1373
    },
    "takhrij": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 283,
+    "ms": 274,
     "ms95": 416
    },
    "mawla": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 393,
+    "ms": 390,
     "ms95": 792
    },
    "1in46": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 359,
+    "ms": 343,
     "ms95": 549
    },
    "setupmotion": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 377,
+    "ms": 376,
     "ms95": 565
    },
    "okulyazilimevi": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 385,
+    "ms": 378,
     "ms95": 544
    },
    "savastutumlu": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 401,
+    "ms": 400,
     "ms95": 584
    },
    "stratagem": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 482,
+    "ms": 470,
     "ms95": 673
    },
    "stratagem-form": {
-    "up": 10818001,
+    "up": 11144001,
     "down": 0,
     "open": 0,
-    "checks": 37,
+    "checks": 38,
     "failed": 0,
     "slow": 0,
     "voids": 0,
-    "ms": 554,
+    "ms": 520,
     "ms95": 740
    }
   }
